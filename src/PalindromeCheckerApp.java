@@ -25,4 +25,28 @@ public class PalindromeCheckerApp {
                 System.out.println("Not a Palindrome");
         }
     }
+    public class PalindromeCheckerApp {
+
+        public static void main(String[] args) {
+            twoPointerCheck("madam");
+        }
+
+        public static void twoPointerCheck(String word) {
+            char[] arr = word.toCharArray();
+            int left = 0, right = arr.length - 1;
+            boolean isPalindrome = true;
+            while (left < right) {
+                if (arr[left] != arr[right]) {
+                    isPalindrome = false;
+                    break;
+                }
+                left++;
+                right--;
+            }
+            if (isPalindrome)
+                System.out.println("Two Pointer → Palindrome");
+            else
+                System.out.println("Not Palindrome");
+        }
+    }
 }
